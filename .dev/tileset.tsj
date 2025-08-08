@@ -1,0 +1,14 @@
+{ "columns":2,
+ "image":"..\/assets\/images\/tileset.png",
+ "imageheight":8,
+ "imagewidth":16,
+ "margin":0,
+ "name":"tileset",
+ "spacing":0,
+ "tilecount":2,
+ "tiledversion":"1.10.2",
+ "tileheight":8,
+ "tilewidth":8,
+ "type":"tileset",
+ "version":"1.10"
+}
